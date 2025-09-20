@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/flipgame/static/css/main.a2c72cf5.css",
+    "main.js": "/flipgame/static/js/main.0f976002.js",
+    "static/js/453.3964c90b.chunk.js": "/flipgame/static/js/453.3964c90b.chunk.js",
+    "index.html": "/flipgame/index.html",
+    "main.a2c72cf5.css.map": "/flipgame/static/css/main.a2c72cf5.css.map",
+    "main.0f976002.js.map": "/flipgame/static/js/main.0f976002.js.map",
+    "453.3964c90b.chunk.js.map": "/flipgame/static/js/453.3964c90b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a2c72cf5.css",
+    "static/js/main.0f976002.js"
+  ]
+}
